@@ -3,5 +3,19 @@
   "description": "Our football tournament is back. Join us on Thursday, January 7 at Double Kick Stadium, 6 to 10 PM. 12 teams of 7 players plus 3 subs: 50 BD per team, with 150 BD for the winning team. Spectators: 2 BD. Bring your INJAZ company as a booth for 10 BD. Food vendors and the Clicks photobooth will be there all night.",
   "deadline": "2027-01-07",
   "dateLabel": "Thursday, January 7, 2027",
-  "category": "Event"
+  "category": "Event",
+  "links": [
+    {
+      "label": "Register a team",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfY4AGeXs92iVHPCgKzhTVh6xkbN_rWydkbEl0EToCJ6Bm0aw/viewform"
+    },
+    {
+      "label": "Get a spectator ticket",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSctf4g0tsQOPp4tEGVj_huBTlwcGEWTUoNSYhUH6kR99kdkXA/viewform"
+    },
+    {
+      "label": "Book a booth",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfJNyv3y54ZrxSxWZSLx6zJtiqfwcsd7w_LggTHK4UoKVt2lw/viewform"
+    }
+  ]
 }
