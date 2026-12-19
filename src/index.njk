@@ -25,8 +25,8 @@ description: Tabeebna is a Bahrain-based student-run nonprofit helping high scho
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow">Right now</p>
-      <h2>Applications are open</h2>
-      <p class="lede">Check the Programs page for current deadlines — new internships and workshops are added throughout the year.</p>
+      <h2>Coming up</h2>
+      <p class="lede">Our next event and anything else open right now. New events and workshops are added throughout the year.</p>
     </div>
 
     {% if opportunities.length > 0 %}
@@ -35,7 +35,7 @@ description: Tabeebna is a Bahrain-based student-run nonprofit helping high scho
           <article class="opportunity-card">
             <div class="opportunity-card__top">
               <span class="opportunity-card__category">{{ item.category }}</span>
-              <span class="opportunity-card__deadline">Due {{ item.deadline | niceDate }}</span>
+              <span class="opportunity-card__deadline">{% if item.dateLabel %}{{ item.dateLabel }}{% else %}Due {{ item.deadline | niceDate }}{% endif %}</span>
             </div>
             <h3>{{ item.title }}</h3>
             <p>{{ item.description }}</p>

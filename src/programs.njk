@@ -17,7 +17,7 @@ description: Current internships, workshops, and events open to high school stud
           <article class="opportunity-card">
             <div class="opportunity-card__top">
               <span class="opportunity-card__category">{{ item.category }}</span>
-              <span class="opportunity-card__deadline">Due {{ item.deadline | niceDate }}</span>
+              <span class="opportunity-card__deadline">{% if item.dateLabel %}{{ item.dateLabel }}{% else %}Due {{ item.deadline | niceDate }}{% endif %}</span>
             </div>
             <h3>{{ item.title }}</h3>
             <p>{{ item.description }}</p>

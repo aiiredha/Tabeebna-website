@@ -16,6 +16,8 @@ Here's what each line means:
 | `description` | One or two friendly sentences explaining what it is and who it's for |
 | `deadline` | The application deadline, written as `"YYYY-MM-DD"` (year-month-day). Example: March 5th, 2027 is `"2027-03-05"` |
 | `applyLink` | The full link to the application form, starting with `https://` |
+| `dateLabel` | Optional. Text to show on the card instead of "Due ...", e.g. `"Thursday, January 7, 2027"`. Use it for events people attend rather than apply to |
+| `links` | Optional. A list of buttons, e.g. `[{ "label": "Register now", "url": "https://..." }]`. Use it instead of `applyLink` when you need more than one button or a custom label |
 | `category` | One word or short phrase, e.g. `"Internship"`, `"Workshop"`, or `"Event"` |
 
 4. Save the file. That's it — the website automatically finds every file in this folder and adds it as a card on the Programs/Opportunities page, and it will always show the soonest deadline first.
